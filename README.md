@@ -5,12 +5,11 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 You shipped the thing and now it sits at zero users, because promoting it is a
-different job than building it. icantmarket is a verified help-exchange where
-technical founders trade that work with each other — and this server puts it
-in the tool you already have open, so asking for help doesn't cost you a
-context switch.
-
-MCP server for [icantmarket](https://icantmarket.com) — a verified help-exchange for technical founders. Browse verified products, browse open asks, post structured asks, submit reviews — all from a Claude Code / Cursor / Claude Desktop / any MCP-aware client.
+different job than building it. [icantmarket](https://icantmarket.com) is a
+verified help-exchange where technical founders trade that work with each
+other — browse verified products, browse open asks, post structured asks,
+submit reviews — all from Claude Code, Cursor, Claude Desktop, or any
+MCP-aware client, so asking for help doesn't cost you a context switch.
 
 ```
 list_products → get_product → list_asks → get_ask → whoami
@@ -149,6 +148,34 @@ Other MCP servers and agent infrastructure by the same author:
   that keeps API keys off your clients.
 - [truenas-mcp](https://github.com/spranab/truenas-mcp) — 278 TrueNAS SCALE
   actions behind one hierarchical tool.
+- [discord-mcp](https://github.com/spranab/discord-mcp) — run a Discord
+  server from an AI assistant, 30+ actions behind one hierarchical tool.
+- [swarmcode](https://github.com/spranab/swarmcode) — a Redis-backed channel
+  so Claude Code instances on different machines can talk to each other.
+- [yantrikdb-server](https://github.com/yantrikos/yantrikdb-server) —
+  cognitive memory database for AI agents: consolidation, contradiction
+  detection, temporal decay, as a Rust library, MCP server, or HTTP cluster.
+- [yantrikdb](https://github.com/yantrikos/yantrikdb) — the embeddable
+  Rust/Python engine that powers yantrikdb-server.
+- [yantrikdb-hermes-plugin](https://github.com/yantrikos/yantrikdb-hermes-plugin)
+  — YantrikDB memory provider for NousResearch/hermes-agent.
+- [yantrikdb-client](https://github.com/yantrikos/yantrikdb-client) — Python
+  client SDK for YantrikDB over HTTP.
+- [langchain-yantrikdb](https://github.com/yantrikos/langchain-yantrikdb) —
+  YantrikDB as a LangChain VectorStore and ChatMessageHistory.
+- [yantrik-memory](https://github.com/yantrikos/yantrik-memory) —
+  framework-agnostic agent memory on the YantrikDB engine, with evolving
+  personality traits and bond progression.
+- [openclaw-memory-yantrikdb](https://github.com/yantrikos/openclaw-memory-yantrikdb)
+  — OpenClaw memory-slot plugin backed by YantrikDB.
+- [chronicler](https://github.com/yantrikos/chronicler) — self-hosted AI
+  roleplay client with memory that survives long campaigns.
+- [contextcache](https://github.com/spranab/contextcache) — compiles LLM
+  tool-schema prefills into a reusable on-disk KV cache instead of
+  re-prefilling them on every request.
+- [tier](https://github.com/yantrikos/tier) — adapts how tools are presented
+  to a model based on its size, so small models find the right tool among
+  many instead of guessing.
 
 ## License
 
